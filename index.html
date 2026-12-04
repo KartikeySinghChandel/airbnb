@@ -6,12 +6,11 @@
   <title>VILLA SOLARIA — Private Clifftop Residence & Ocean Sanctuary</title>
   <meta name="description" content="Villa Solaria is a private 4-bedroom architectural clifftop estate perched 300ft above the ocean with private 20m heated infinity pool, games lounge, private chef, and panoramic sea suites." />
   
-  <!-- Custom Architectural Monogram Favicon (No generic or gemini icon) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2308090a'/%3E%3Cpath d='M10 9 L16 23 L22 9' fill='none' stroke='%23c7a77b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='7' r='1.2' fill='%23e4cbb0'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M10 9 L16 23 L22 9' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='7' r='1.2' fill='%23ffffff'/%3E%3C/svg%3E" />
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="/src/style.css" />
 </head>
@@ -25,13 +24,165 @@
         <span class="logo-coord">15°29'N 73°46'E · CLIFFTOP RESIDENCE · 300FT</span>
       </a>
 
-      <nav class="desktop-nav" aria-label="Main Navigation">
-        <a href="#shot1-section" class="nav-link"><span class="nl-num">01</span>Descent</a>
-        <a href="#shot2-section" class="nav-link"><span class="nl-num">02</span>Arrival</a>
-        <a href="#services" class="nav-link"><span class="nl-num">03</span>Services</a>
-        <a href="#spaces" class="nav-link"><span class="nl-num">04</span>The Estate</a>
-        <a href="#specs" class="nav-link"><span class="nl-num">05</span>Specifications</a>
-        <a href="#inquire" class="nav-link"><span class="nl-num">06</span>Rates & Booking</a>
+      <!-- Motion Navigation Menu (faithfully matching motion-navigation-menu.tsx) -->
+      <nav class="motion-nav-root" id="motion-nav-root" data-slot="navigation-menu" data-viewport="true" aria-label="Main Navigation">
+        <ul class="motion-nav-list" id="motion-nav-list" data-slot="navigation-menu-list">
+          <!-- Animated Sliding Spring Highlight Pill (Highlight primitive) -->
+          <div class="motion-nav-highlight" id="motion-nav-highlight" aria-hidden="true"></div>
+
+          <!-- Item 1: Descent -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="descent">
+            <a href="#shot1-section" class="motion-nav-link" data-slot="navigation-menu-link">
+              <span>Descent</span>
+            </a>
+          </li>
+
+          <!-- Item 2: Arrival -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="arrival">
+            <a href="#shot2-section" class="motion-nav-link" data-slot="navigation-menu-link">
+              <span>Arrival</span>
+            </a>
+          </li>
+
+          <!-- Item 3: Services (with Motion Dropdown) -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="services">
+            <button type="button" class="motion-nav-trigger" data-slot="navigation-menu-trigger" data-value="services" data-state="closed" aria-expanded="false">
+              <span>Services</span>
+              <svg class="mn-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+          </li>
+
+          <!-- Item 4: The Estate (with Motion Dropdown) -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="spaces">
+            <button type="button" class="motion-nav-trigger" data-slot="navigation-menu-trigger" data-value="spaces" data-state="closed" aria-expanded="false">
+              <span>The Estate</span>
+              <svg class="mn-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+          </li>
+
+          <!-- Item 5: Specifications (with Motion Dropdown) -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="specs">
+            <button type="button" class="motion-nav-trigger" data-slot="navigation-menu-trigger" data-value="specs" data-state="closed" aria-expanded="false">
+              <span>Specifications</span>
+              <svg class="mn-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+          </li>
+
+          <!-- Item 6: Rates & Booking -->
+          <li class="motion-nav-item" data-slot="navigation-menu-item" data-value="inquire">
+            <a href="#inquire" class="motion-nav-link" data-slot="navigation-menu-link">
+              <span>Rates & Booking</span>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Dynamic Floating Motion Viewport Dropdown -->
+        <div class="motion-nav-viewport-wrapper" id="motion-nav-viewport-wrapper">
+          <div class="motion-nav-indicator" id="motion-nav-indicator" data-slot="navigation-menu-indicator">
+            <div class="mn-indicator-arrow"></div>
+          </div>
+          <div class="motion-nav-viewport" id="motion-nav-viewport" data-slot="navigation-menu-viewport">
+            <!-- Dropdown Content: Services -->
+            <div class="motion-nav-content" data-slot="navigation-menu-content" data-content="services">
+              <div class="mn-grid mn-grid-services">
+                <a href="#services" class="mn-card-featured">
+                  <div class="mn-cf-img" style="background-image: url('/assets/sunset-loungers.jpg');"></div>
+                  <div class="mn-cf-body">
+                    <span class="mn-cf-tag">CURATED EXPERIENCES</span>
+                    <h4>Tailored Clifftop Hospitality</h4>
+                    <p>Bespoke daily culinary, ocean yacht charters & private wellness sanctuary.</p>
+                  </div>
+                </a>
+                <div class="mn-links-group">
+                  <a href="#services" class="mn-sublink">
+                    <span class="mn-sublink-icon">🍽️</span>
+                    <div>
+                      <strong>Michelin-Caliber Dining</strong>
+                      <span>Private executive chef & sunset wine pairings</span>
+                    </div>
+                  </a>
+                  <a href="#services" class="mn-sublink">
+                    <span class="mn-sublink-icon">🚁</span>
+                    <div>
+                      <strong>Helicopter & Armored Transfer</strong>
+                      <span>Direct helipad access & clifftop chauffeur</span>
+                    </div>
+                  </a>
+                  <a href="#services" class="mn-sublink">
+                    <span class="mn-sublink-icon">⛵</span>
+                    <div>
+                      <strong>Private Ocean Charters</strong>
+                      <span>Day voyages along coastal promontories</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dropdown Content: The Estate -->
+            <div class="motion-nav-content" data-slot="navigation-menu-content" data-content="spaces">
+              <div class="mn-grid mn-grid-estate">
+                <div class="mn-estate-strip">
+                  <a href="#spaces" class="mn-estate-thumb">
+                    <img src="/assets/suite-bedroom.jpg" alt="Master Suite" />
+                    <span class="met-title">Master Suite</span>
+                    <span class="met-sub">Ocean King</span>
+                  </a>
+                  <a href="#spaces" class="mn-estate-thumb">
+                    <img src="/assets/sunset-loungers.jpg" alt="Pool" />
+                    <span class="met-title">20m Infinity Pool</span>
+                    <span class="met-sub">Heated Mineral</span>
+                  </a>
+                  <a href="#spaces" class="mn-estate-thumb">
+                    <img src="/assets/suite-bath.jpg" alt="Bath" />
+                    <span class="met-title">Slate Ocean Bath</span>
+                    <span class="met-sub">Dual Rainshowers</span>
+                  </a>
+                  <a href="#spaces" class="mn-estate-thumb">
+                    <img src="/assets/games-lounge.jpg" alt="Games" />
+                    <span class="met-title">Recreation Parlor</span>
+                    <span class="met-sub">Billiards & Cinema</span>
+                  </a>
+                </div>
+                <div class="mn-estate-bottom">
+                  <span>DISCOVER ALL 6 PRIVATE COMPOUND SPACES</span>
+                  <a href="#spaces" class="mn-cta-link">View Layout &rarr;</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dropdown Content: Specifications -->
+            <div class="motion-nav-content" data-slot="navigation-menu-content" data-content="specs">
+              <div class="mn-grid mn-grid-specs">
+                <div class="mn-spec-stat">
+                  <span class="mss-val">300<small>FT</small></span>
+                  <span class="mss-lbl">Elevation</span>
+                </div>
+                <div class="mn-spec-stat">
+                  <span class="mss-val">5,400<small>SQ.FT</small></span>
+                  <span class="mss-lbl">Living Space</span>
+                </div>
+                <div class="mn-spec-stat">
+                  <span class="mss-val">4.5<small>ACRES</small></span>
+                  <span class="mss-lbl">Gated Solitude</span>
+                </div>
+                <div class="mn-spec-stat">
+                  <span class="mss-val">20<small>METERS</small></span>
+                  <span class="mss-lbl">Mineral Pool</span>
+                </div>
+                <div class="mn-specs-note">
+                  <span>Architectural Dossier: Basalt Bedrock Reinforcement • German Glazing • Starlink Enterprise</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </nav>
 
       <div class="header-cta">
@@ -82,7 +233,7 @@
     <!-- ============================================================== -->
     <section class="shot-track" id="shot1-section">
       <div class="shot-sticky" id="shot1-sticky">
-        <canvas id="shot1-canvas" class="shot-canvas" width="1920" height="1080"></canvas>
+        <canvas id="shot1-canvas" class="shot-canvas" width="3840" height="2160"></canvas>
         <div class="canvas-vignette"></div>
 
         <!-- Overlays for Shot 1 -->
@@ -154,7 +305,7 @@
     <!-- ============================================================== -->
     <section class="shot-track" id="shot2-section">
       <div class="shot-sticky" id="shot2-sticky">
-        <canvas id="shot2-canvas" class="shot-canvas" width="1920" height="1080"></canvas>
+        <canvas id="shot2-canvas" class="shot-canvas" width="3840" height="2160"></canvas>
         <div class="canvas-vignette"></div>
 
         <!-- Overlays for Shot 2 -->
@@ -223,88 +374,42 @@
     <!-- SECTION 3: CURATED ESTATE SERVICES & EXPERIENCES              -->
     <!-- Bespoke private culinary, spa, ocean charters, & chauffeur    -->
     <!-- ============================================================== -->
-    <section class="section-services" id="services">
-      <div class="container">
-        <div class="section-head text-center-custom">
+    <!-- SECTION 3: CURATED ESTATE SERVICES & EXPERIENCES              -->
+    <!-- Bespoke private culinary, spa, ocean charters, & chauffeur    -->
+    <!-- 3D FOCAL SHOWCASE & INTERACTIVE CAROUSEL                      -->
+    <!-- ============================================================== -->
+    <section class="section-services oiw-section" id="services">
+      <div class="oiw-viewport" id="oiw-viewport">
+        <!-- Floating Ambient Background Lighting -->
+        <div class="oiw-ambient-glow" aria-hidden="true"></div>
+
+        <!-- Section Header (Dedicated Top Zone - Never Overlapped) -->
+        <header class="oiw-header">
           <span class="eyebrow">BESPOKE RESIDENCE HOSPITALITY</span>
           <h2 class="section-heading">Curated Estate Services</h2>
-          <p class="section-sub margin-auto">
-            Every stay at Villa Solaria is tailored exclusively around your party. From private culinary direction to offshore marine expeditions and in-villa restorative wellness.
+          <p class="section-sub">
+            Every stay at Villa Solaria is thoughtfully tailored to your preferences, with bespoke experiences delivered through our signature estate services.
           </p>
-        </div>
+        </header>
 
-        <div class="services-cards-grid">
-          <!-- Service Card 1: Gastronomy -->
-          <div class="service-card">
-            <div class="sc-img-wrap">
-              <img src="/assets/estate-day.jpg" alt="Private Chef & Dining" loading="lazy" />
-              <div class="sc-badge">MICHELIN CALIBER</div>
-            </div>
-            <div class="sc-content">
-              <span class="sc-category">CULINARY EXCELLENCE</span>
-              <h3>Private Executive Chef & Cellar</h3>
-              <p>Tailored daily dining featuring fresh-caught Pacific yellowfin, local organic estate herbs, and sommelier-curated sunset wine pairings on the pool cantilever.</p>
-              <ul class="sc-features">
-                <li>Customized Daily Tasting Menus</li>
-                <li>Sunrise Clifftop Champagne Breakfast</li>
-                <li>Rare Vintage Wine & Mezcal Cellar</li>
-              </ul>
-            </div>
+        <!-- 3D Showcase Stage (Dedicated Middle Zone) -->
+        <div class="oiw-stage" id="oiw-stage">
+          <!-- Left & Right Nav Arrows -->
+          <button type="button" class="oiw-nav-arrow oiw-prev-arrow" id="oiw-prev-btn" aria-label="Previous Service">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+
+          <div class="oiw-carousel-track" id="oiw-carousel-track">
+            <!-- 8 3D cards populated dynamically -->
           </div>
 
-          <!-- Service Card 2: Clifftop Spa -->
-          <div class="service-card">
-            <div class="sc-img-wrap">
-              <img src="/assets/suite-bath.jpg" alt="Clifftop Wellness & Spa" loading="lazy" />
-              <div class="sc-badge">RESTORATIVE</div>
-            </div>
-            <div class="sc-content">
-              <span class="sc-category">WELLNESS & MINDFULNESS</span>
-              <h3>Clifftop Sound & Mineral Spa</h3>
-              <p>Rejuvenate over crashing Pacific surf with private morning yoga instruction, Tibetan sound frequency baths, and deep-tissue botanical massage therapy.</p>
-              <ul class="sc-features">
-                <li>Cantilever Sunrise Yoga Sessions</li>
-                <li>Submerged Infinity Mineral Soaks</li>
-                <li>In-Suite Organic Herbal Body Work</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Service Card 3: Chauffeur & Helipad -->
-          <div class="service-card">
-            <div class="sc-img-wrap">
-              <img src="/assets/aerial-estate.jpg" alt="Aviation & Chauffeur Logistics" loading="lazy" />
-              <div class="sc-badge">AIR & ROAD</div>
-            </div>
-            <div class="sc-content">
-              <span class="sc-category">TRANSIT & LOGISTICS</span>
-              <h3>Private Chauffeur & Helipad Access</h3>
-              <p>Effortless arrival via dedicated airport Range Rover escort or direct landing at the clifftop helipad coordinates. On-call private driver throughout your stay.</p>
-              <ul class="sc-features">
-                <li>Direct Helipad Landing Clearance</li>
-                <li>Range Rover Autobiography On-Call</li>
-                <li>VIP Tarmac Clearance & Escort</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Service Card 4: Marine Expeditions -->
-          <div class="service-card">
-            <div class="sc-img-wrap">
-              <img src="/assets/infinity-dusk.jpg" alt="Pacific Ocean Expeditions" loading="lazy" />
-              <div class="sc-badge">PRIVATE MARITIME</div>
-            </div>
-            <div class="sc-content">
-              <span class="sc-category">OCEAN EXPEDITIONS</span>
-              <h3>60ft Catamaran Day Charters</h3>
-              <p>Board our partner 60-foot luxury power catamaran from a private secluded cove for guided sunset dolphin watching, Seabob diving, and hidden beach picnics.</p>
-              <ul class="sc-features">
-                <li>Secluded Cove Anchorages & SUPs</li>
-                <li>Chef-Prepared Offshore Seafood Feast</li>
-                <li>Certified Private Coastal Surf Guide</li>
-              </ul>
-            </div>
-          </div>
+          <button type="button" class="oiw-nav-arrow oiw-next-arrow" id="oiw-next-btn" aria-label="Next Service">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
         </div>
       </div>
     </section>
@@ -315,83 +420,141 @@
     <!-- ============================================================== -->
     <section class="section-spaces" id="spaces">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">ESTATE LAYOUT & SPACES</span>
-          <h2 class="section-heading">Designed for Complete Solitude</h2>
-          <p class="section-sub">
-            Villa Solaria is leased exclusively as an entire private compound. Every space was positioned to capture morning daylight, evening sunsets, and clean sea air.
-          </p>
+        <div class="section-head spaces-header">
+          <div class="section-head-left">
+            <span class="eyebrow">ESTATE LAYOUT & SPACES</span>
+            <h2 class="section-heading">Designed for Complete Solitude</h2>
+            <p class="section-sub">
+              Villa Solaria is leased exclusively as an entire private compound. Every space was positioned to capture morning daylight, evening sunsets, and clean sea air.
+            </p>
+          </div>
+          <!-- Interactive Filter Tabs -->
+          <div class="spaces-filter-bar" id="spaces-filter-bar" role="tablist" aria-label="Estate Spaces Filter">
+            <button type="button" class="spaces-filter-btn active" data-filter="all">All Spaces (6)</button>
+            <button type="button" class="spaces-filter-btn" data-filter="suites">Suites & Baths</button>
+            <button type="button" class="spaces-filter-btn" data-filter="wellness">Terrace & Pool</button>
+            <button type="button" class="spaces-filter-btn" data-filter="entertainment">Recreation & Grounds</button>
+          </div>
         </div>
 
-        <div class="spaces-showcase-grid">
+        <div class="spaces-showcase-grid" id="spaces-grid">
           <!-- Space 1: Primary Suite -->
-          <div class="space-item large">
+          <div class="space-item" data-category="suites">
             <div class="space-image-wrapper">
               <img src="/assets/suite-bedroom.jpg" alt="Primary Ocean Suite" loading="lazy" />
               <div class="space-hover-gradient"></div>
+              <span class="space-badge">PRIMARY RESIDENCE</span>
             </div>
             <div class="space-details">
               <span class="space-tag">PRIMARY SUITE</span>
               <h3>The Oceanfront Master Suite</h3>
               <p>Hand-crafted teak king platform bed, motorized floor-to-ceiling glass sliding doors, private sunrise viewing terrace, and dedicated writing desk.</p>
               <div class="space-specs">
-                <span>King Bed</span>
+                <span>King Platform</span>
                 <span>En-Suite Bath</span>
-                <span>Ocean Terrace</span>
-                <span>AC & Fans</span>
+                <span>Sunrise Terrace</span>
+                <span>Climate Control</span>
               </div>
             </div>
           </div>
 
           <!-- Space 2: Cantilevered Pool -->
-          <div class="space-item">
+          <div class="space-item" data-category="wellness">
             <div class="space-image-wrapper">
               <img src="/assets/sunset-loungers.jpg" alt="Poolside Sun Loungers" loading="lazy" />
               <div class="space-hover-gradient"></div>
+              <span class="space-badge">SIGNATURE FEATURE</span>
             </div>
             <div class="space-details">
               <span class="space-tag">THE TERRACE</span>
               <h3>20m Cantilevered Pool</h3>
               <p>Heated mineral salt infinity pool hovering 300ft above breaking waves. Features submerged bar stools and wide travertine daybed decks.</p>
+              <div class="space-specs">
+                <span>20m Heated Salt</span>
+                <span>Zero Edge</span>
+                <span>Submerged Bar</span>
+                <span>Travertine Daybeds</span>
+              </div>
             </div>
           </div>
 
           <!-- Space 3: Ocean Soaking Bath -->
-          <div class="space-item">
+          <div class="space-item" data-category="suites">
             <div class="space-image-wrapper">
               <img src="/assets/suite-bath.jpg" alt="Master Bathroom Tub" loading="lazy" />
               <div class="space-hover-gradient"></div>
+              <span class="space-badge">SPA SANCTUARY</span>
             </div>
             <div class="space-details">
               <span class="space-tag">BATHROOM SANCTUARY</span>
               <h3>Deep Soaking Ocean Bath</h3>
               <p>Cast ceramic soaking tub positioned directly against the oceanfront window. Finished in natural slate with dual walk-in rainfall showers.</p>
+              <div class="space-specs">
+                <span>Ceramic Soak Tub</span>
+                <span>Oceanfront Glass</span>
+                <span>Dual Rainfall</span>
+                <span>Natural Slate</span>
+              </div>
             </div>
           </div>
 
           <!-- Space 4: Games & Entertainment Lounge -->
-          <div class="space-item">
+          <div class="space-item" data-category="entertainment">
             <div class="space-image-wrapper">
               <img src="/assets/games-lounge.jpg" alt="Billiards and Table Tennis Lounge" loading="lazy" />
               <div class="space-hover-gradient"></div>
+              <span class="space-badge">PRIVATE CLUB</span>
             </div>
             <div class="space-details">
               <span class="space-tag">ENTERTAINMENT</span>
               <h3>Private Recreation Parlor</h3>
-              <p>Tournament-spec table tennis, custom mahogany billiards table, foosball, and plush leather reclining cinema lounges.</p>
+              <p>Tournament-spec table tennis, custom mahogany billiards table, foosball, and plush leather reclining cinema lounges with 4K projection.</p>
+              <div class="space-specs">
+                <span>Mahogany Billiards</span>
+                <span>Tournament TT</span>
+                <span>Cinema Recliners</span>
+                <span>Foosball Lounge</span>
+              </div>
             </div>
           </div>
 
           <!-- Space 5: Sunset Edge -->
-          <div class="space-item">
+          <div class="space-item" data-category="wellness">
             <div class="space-image-wrapper">
               <img src="/assets/infinity-dusk.jpg" alt="Couple in infinity pool at dusk" loading="lazy" />
               <div class="space-hover-gradient"></div>
+              <span class="space-badge">GOLDEN HOUR</span>
             </div>
             <div class="space-details">
               <span class="space-tag">DUSK VISTA</span>
               <h3>Pacific Sunset Deck</h3>
-              <p>The western promontory catches the full spectrum of dusk. Zero light pollution allows stellar stargazing once evening falls.</p>
+              <p>The western promontory catches the full spectrum of dusk. Zero light pollution allows stellar stargazing once evening falls over the Pacific.</p>
+              <div class="space-specs">
+                <span>Sunset Vista</span>
+                <span>Stargazing Deck</span>
+                <span>Fire Table</span>
+                <span>Zero Ambient Light</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Space 6: Estate Grounds & Clifftop Promontory -->
+          <div class="space-item" data-category="entertainment">
+            <div class="space-image-wrapper">
+              <img src="/assets/estate-day.jpg" alt="4.5-Acre Private Gated Clifftop Grounds" loading="lazy" />
+              <div class="space-hover-gradient"></div>
+              <span class="space-badge">GATED COMPOUND</span>
+            </div>
+            <div class="space-details">
+              <span class="space-tag">ESTATE GROUNDS</span>
+              <h3>4.5-Acre Clifftop Promontory</h3>
+              <p>Gated ocean estate featuring private subtropical botanical walking paths, basalt clifftop meditation lookouts, helipad arrival, and complete 360° Pacific privacy.</p>
+              <div class="space-specs">
+                <span>Helipad Access</span>
+                <span>Gated Security</span>
+                <span>Botanical Trails</span>
+                <span>Basalt Lookouts</span>
+              </div>
             </div>
           </div>
         </div>
@@ -405,35 +568,14 @@
     <section class="section-specs" id="specs">
       <div class="container">
         <div class="specs-box-modern">
-          <!-- Top Architectural Metric Callouts -->
-          <div class="specs-metrics-bar">
-            <div class="sm-card">
-              <span class="sm-value">300<small>FT</small></span>
-              <span class="sm-title">Ocean Elevation</span>
-              <span class="sm-sub">Sheer basalt cliff promontory</span>
-            </div>
-            <div class="sm-card">
-              <span class="sm-value">5,400<small>SQ.FT</small></span>
-              <span class="sm-title">Interior Living</span>
-              <span class="sm-sub">Climate-controlled sanctuary</span>
-            </div>
-            <div class="sm-card">
-              <span class="sm-value">4.5<small>ACRES</small></span>
-              <span class="sm-title">Private Gated Estate</span>
-              <span class="sm-sub">100% ocean-facing privacy</span>
-            </div>
-            <div class="sm-card">
-              <span class="sm-value">20<small>METERS</small></span>
-              <span class="sm-title">Heated Mineral Pool</span>
-              <span class="sm-sub">Zero-edge Pacific infinity</span>
-            </div>
-          </div>
-
-          <!-- Specs Header -->
+          <!-- 1. Specs Header (Top Zone) -->
           <div class="specs-modern-header">
-            <div>
+            <div class="specs-header-info">
               <span class="eyebrow">ARCHITECTURAL DOSSIER</span>
               <h2 class="section-heading">Estate Specifications Matrix</h2>
+              <p class="section-sub">
+                Engineered into sheer coastal basalt with commercial-grade sustainability, redundant satellite connectivity, and bespoke handcrafted materials.
+              </p>
             </div>
             <div class="specs-pricing-badge">
               <span class="spb-label">EXCLUSIVE BUYOUT</span>
@@ -442,26 +584,96 @@
             </div>
           </div>
 
-          <!-- 4 Architectural Pillars Grid -->
-          <div class="specs-pillars-grid">
+          <!-- 2. Top Architectural Metric Callouts (With Animated Target Data) -->
+          <div class="specs-metrics-bar" id="specs-metrics-bar">
+            <div class="sm-card" data-val="300" data-suffix="FT">
+              <div class="sm-card-top">
+                <span class="sm-value"><span class="sm-counter">300</span><small>FT</small></span>
+                <span class="sm-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                  </svg>
+                </span>
+              </div>
+              <span class="sm-title">Ocean Elevation</span>
+              <span class="sm-sub">Sheer basalt cliff promontory</span>
+              <div class="sm-indicator"><div class="sm-indicator-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="sm-card" data-val="5400" data-suffix="SQ.FT">
+              <div class="sm-card-top">
+                <span class="sm-value"><span class="sm-counter">5,400</span><small>SQ.FT</small></span>
+                <span class="sm-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M3 9h18M9 21V9"/>
+                  </svg>
+                </span>
+              </div>
+              <span class="sm-title">Interior Living</span>
+              <span class="sm-sub">Climate-controlled sanctuary</span>
+              <div class="sm-indicator"><div class="sm-indicator-fill" style="width: 92%;"></div></div>
+            </div>
+
+            <div class="sm-card" data-val="4.5" data-suffix="ACRES" data-decimal="true">
+              <div class="sm-card-top">
+                <span class="sm-value"><span class="sm-counter">4.5</span><small>ACRES</small></span>
+                <span class="sm-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 2 22 22 22 12 2"/>
+                  </svg>
+                </span>
+              </div>
+              <span class="sm-title">Private Gated Estate</span>
+              <span class="sm-sub">100% ocean-facing privacy</span>
+              <div class="sm-indicator"><div class="sm-indicator-fill" style="width: 78%;"></div></div>
+            </div>
+
+            <div class="sm-card" data-val="20" data-suffix="METERS">
+              <div class="sm-card-top">
+                <span class="sm-value"><span class="sm-counter">20</span><small>METERS</small></span>
+                <span class="sm-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12h20M2 17h20M2 7h20"/>
+                  </svg>
+                </span>
+              </div>
+              <span class="sm-title">Heated Mineral Pool</span>
+              <span class="sm-sub">Zero-edge Pacific infinity</span>
+              <div class="sm-indicator"><div class="sm-indicator-fill" style="width: 95%;"></div></div>
+            </div>
+          </div>
+
+          <!-- 3. 4 Architectural Pillars Grid -->
+          <div class="specs-pillars-grid" id="specs-pillars-grid">
             <!-- Pillar 1 -->
             <div class="pillar-card">
               <div class="pillar-head">
-                <span class="pillar-num">01</span>
+                <div class="pillar-meta">
+                  <span class="pillar-num">01</span>
+                  <span class="pillar-badge">ENGINEERING</span>
+                </div>
                 <h3>Structure & Materials</h3>
               </div>
               <ul class="pillar-list">
                 <li><strong>Cast Concrete & Basalt:</strong> Built directly into the ancient headland cliff with seismic reinforcement.</li>
-                <li><strong>Motorized Glass:</strong> Floor-to-ceiling Schuco German insulated glass sliders with 99% UV rejection.</li>
+                <li><strong>Motorized Glass:</strong> Floor-to-ceiling Schüco German insulated glass sliders with 99% UV rejection.</li>
                 <li><strong>Natural Surfaces:</strong> Hand-cut Italian travertine terraces and Indonesian solid teak millwork.</li>
                 <li><strong>Cantilever Physics:</strong> Reinforced tension post-stressed beams hovering 20m out over open ocean.</li>
               </ul>
+              <div class="pillar-footer">
+                <span class="pf-pill">Seismic Grade A</span>
+                <span class="pf-pill">German Glazing</span>
+              </div>
             </div>
 
             <!-- Pillar 2 -->
             <div class="pillar-card">
               <div class="pillar-head">
-                <span class="pillar-num">02</span>
+                <div class="pillar-meta">
+                  <span class="pillar-num">02</span>
+                  <span class="pillar-badge">RESIDENCE</span>
+                </div>
                 <h3>Accommodations</h3>
               </div>
               <ul class="pillar-list">
@@ -470,12 +682,19 @@
                 <li><strong>Bespoke Bedding:</strong> Custom Belgian linen bedding, organic memory foam, and motorized blackout shades.</li>
                 <li><strong>Capacities:</strong> Up to 10 overnight guests with dedicated luggage and dressing wings.</li>
               </ul>
+              <div class="pillar-footer">
+                <span class="pf-pill">4 En-Suites</span>
+                <span class="pf-pill">Belgian Linens</span>
+              </div>
             </div>
 
             <!-- Pillar 3 -->
             <div class="pillar-card">
               <div class="pillar-head">
-                <span class="pillar-num">03</span>
+                <div class="pillar-meta">
+                  <span class="pillar-num">03</span>
+                  <span class="pillar-badge">LEISURE</span>
+                </div>
                 <h3>Leisure & Recreation</h3>
               </div>
               <ul class="pillar-list">
@@ -484,20 +703,31 @@
                 <li><strong>Screening Lounge:</strong> 4K laser projection cinema room with reclining Italian leather armchairs.</li>
                 <li><strong>Sunset Fire Decks:</strong> Sunken cliffside firepit lounge with built-in gas radiant heat.</li>
               </ul>
+              <div class="pillar-footer">
+                <span class="pf-pill">4K Laser Cinema</span>
+                <span class="pf-pill">Heated Infinity</span>
+              </div>
             </div>
 
             <!-- Pillar 4 -->
             <div class="pillar-card">
               <div class="pillar-head">
-                <span class="pillar-num">04</span>
+                <div class="pillar-meta">
+                  <span class="pillar-num">04</span>
+                  <span class="pillar-badge">INFRASTRUCTURE</span>
+                </div>
                 <h3>Systems & Security</h3>
               </div>
               <ul class="pillar-list">
                 <li><strong>Starlink Enterprise:</strong> High-bandwidth 500 Mbps redundant satellite connection across estate.</li>
                 <li><strong>Off-Grid Solar:</strong> 45kW rooftop solar array backed by dual Tesla commercial Powerwall units.</li>
-                <li><strong>Acoustic Multi-Zone:</strong> Concealed Sonos architectural architectural audio through all indoor/outdoor zones.</li>
+                <li><strong>Acoustic Multi-Zone:</strong> Concealed Sonos architectural audio through all indoor/outdoor zones.</li>
                 <li><strong>Private Security:</strong> Gated single-road access with 24/7 guarded checkpoint and discreet monitoring.</li>
               </ul>
+              <div class="pillar-footer">
+                <span class="pf-pill">Starlink 500Mbps</span>
+                <span class="pf-pill">Tesla Powerwalls</span>
+              </div>
             </div>
           </div>
         </div>
